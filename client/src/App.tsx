@@ -97,49 +97,32 @@ export default function App() {
           </div>
         </section>
 
-        <div className="mx-auto max-w-[960px] px-6 sm:px-8">
-          <div className="border-t border-rule-light" />
-        </div>
-
-        {/* ── Product ── */}
-        <section className="mx-auto max-w-[960px] px-6 py-20 sm:px-8 sm:py-24">
-          <div className="grid gap-0 md:grid-cols-3">
-            {/* Intake */}
-            <div className="border-b border-rule-light py-8 md:border-b-0 md:border-r md:py-0 md:pr-10">
-              <span className="text-[0.8125rem] font-medium tracking-wide text-ink-tertiary">01</span>
-              <h3 className="mt-3 font-[family-name:var(--font-heading)] text-[1.25rem] font-semibold leading-[1.25] text-ink">
-                Intake
-              </h3>
-              <p className="mt-4 text-[0.9375rem] leading-[1.7] text-ink-secondary">
+        {/* ── What Quorum does ── */}
+        <section className="mx-auto max-w-[680px] px-6 py-20 sm:px-8 sm:py-24">
+          <h2 className="font-[family-name:var(--font-heading)] text-[1.625rem] font-bold leading-[1.2] tracking-[-0.015em] text-ink sm:text-[2rem]">
+            What the software does
+          </h2>
+          <dl className="mt-10 space-y-0">
+            <div className="border-t border-rule-light py-7">
+              <dt className="font-[family-name:var(--font-heading)] text-[1.0625rem] font-semibold text-ink">Intake</dt>
+              <dd className="mt-2 text-[0.9375rem] leading-[1.7] text-ink-secondary">
                 Real-time donor eligibility and limit checks against latest Elections Canada rules. Stop over-contributions before they happen.
-              </p>
+              </dd>
             </div>
-            {/* Reporting */}
-            <div className="border-b border-rule-light py-8 md:border-b-0 md:border-r md:py-0 md:px-10">
-              <span className="text-[0.8125rem] font-medium tracking-wide text-ink-tertiary">02</span>
-              <h3 className="mt-3 font-[family-name:var(--font-heading)] text-[1.25rem] font-semibold leading-[1.25] text-ink">
-                Reporting
-              </h3>
-              <p className="mt-4 text-[0.9375rem] leading-[1.7] text-ink-secondary">
+            <div className="border-t border-rule-light py-7">
+              <dt className="font-[family-name:var(--font-heading)] text-[1.0625rem] font-semibold text-ink">Reporting</dt>
+              <dd className="mt-2 text-[0.9375rem] leading-[1.7] text-ink-secondary">
                 One-click generation of the EC 2050 financial return. No more 48-hour marathons before filing deadlines.
-              </p>
+              </dd>
             </div>
-            {/* Audit-Ready */}
-            <div className="py-8 md:py-0 md:pl-10">
-              <span className="text-[0.8125rem] font-medium tracking-wide text-ink-tertiary">03</span>
-              <h3 className="mt-3 font-[family-name:var(--font-heading)] text-[1.25rem] font-semibold leading-[1.25] text-ink">
-                Audit-Ready
-              </h3>
-              <p className="mt-4 text-[0.9375rem] leading-[1.7] text-ink-secondary">
+            <div className="border-t border-rule-light py-7">
+              <dt className="font-[family-name:var(--font-heading)] text-[1.0625rem] font-semibold text-ink">Audit trail</dt>
+              <dd className="mt-2 text-[0.9375rem] leading-[1.7] text-ink-secondary">
                 An automated evidence file. Every transaction is backed by a digital paper trail, organized exactly how an auditor expects to see it.
-              </p>
+              </dd>
             </div>
-          </div>
+          </dl>
         </section>
-
-        <div className="mx-auto max-w-[960px] px-6 sm:px-8">
-          <div className="border-t border-rule-light" />
-        </div>
 
         {/* ── Who It's For ── */}
         <section className="mx-auto max-w-[680px] px-6 py-20 sm:px-8 sm:py-24">
